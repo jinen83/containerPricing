@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DronaHQ Pricing Deck 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f4f7f9; }
+        .slide { display: none; min-height: 100vh; transition: opacity 0.5s ease-in-out; }
+        .active-slide { display: flex; flex-direction: column; }
+        .gradient-text { background: linear-gradient(90deg, #0052cc, #00c6ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card { background: white; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .logo-scroll img { height: 30px; filter: grayscale(100%); opacity: 0.7; margin: 0 20px; }
+    </style>
+</head>
+<body class="overflow-hidden">
+
+    <div class="fixed bottom-8 right-8 z-50 flex gap-4">
+        <button onclick="prevSlide()" class="bg-gray-800 text-white px-4 py-2 rounded-full hover:bg-black transition">← Prev</button>
+        <button onclick="nextSlide()" class="bg-blue-600 text-white px-4 py-2 rounded-full hover:bg-blue-700 transition">Next →</button>
+    </div>
+
+    <section id="slide-1" class="slide active-slide items-center justify-center text-center p-10 bg-white">
+        <img src="https://www.dronahq.com/wp-content/uploads/2024/11/DronaHQ-Logo_Dark-1.png" alt="DronaHQ Logo" class="w-64 mb-12">
+        <h1 class="text-6xl font-extrabold mb-4">Enterprise Pricing <span class="gradient-text">2026</span></h1>
+        <p class="text-xl text-gray-600 mb-12 max-w-2xl">Powering the next generation of internal tools with Vibe Coding and Agentic Workflows.</p>
+        
+        <div class="mt-20">
+            <p class="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-6">Trusted by Industry Leaders</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 opacity-60">
+                <span class="font-bold text-xl">Mondelez</span>
+                <span class="font-bold text-xl">Wipro</span>
+                <span class="font-bold text-xl">Drata</span>
+                <span class="font-bold text-xl">Dolly.com</span>
+                <span class="font-bold text-xl">Endy</span>
+                <span class="font-bold text-xl">IndigoAG</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="slide-2" class="slide items-center justify-center p-10 bg-[#001529] text-white">
+        <div class="max-w-6xl w-full">
+            <h2 class="text-4xl font-bold mb-10 border-l-4 border-blue-500 pl-4">Platform Licensing</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card p-8 bg-white/5 border border-white/10">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">Cloud Enterprise</h3>
+                    <div class="text-4xl font-bold mb-4">$12<span class="text-lg font-normal text-gray-400">/user/mo</span></div>
+                    <ul class="text-sm space-y-3 text-gray-300">
+                        <li>• Full App Building Tools</li>
+                        <li>• Managed Container Hosting</li>
+                        <li>• **Unlimited Apps**</li>
+                        <li>• 100GB Data Included</li>
+                    </ul>
+                </div>
+
+                <div class="card p-8 bg-white/5 border border-blue-500/50 scale-105">
+                    <div class="bg-blue-600 text-[10px] uppercase font-bold py-1 px-2 rounded absolute top-4 right-4">Most Popular</div>
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">On-Prem Enterprise</h3>
+                    <div class="text-4xl font-bold mb-4">$5<span class="text-lg font-normal text-gray-400">/user/mo</span></div>
+                    <ul class="text-sm space-y-3 text-gray-300">
+                        <li>• Full App Building Tools</li>
+                        <li>• Self-Hosted Infrastructure</li>
+                        <li>• **Unlimited Apps**</li>
+                        <li>• Complete Data Sovereignty</li>
+                    </ul>
+                </div>
+
+                <div class="card p-8 bg-white/5 border border-white/10 text-gray-400">
+                    <h3 class="text-xl font-semibold text-gray-300 mb-2">Runtime Only</h3>
+                    <div class="text-4xl font-bold mb-4 text-white">$2<span class="text-lg font-normal text-gray-400">/user/yr</span></div>
+                    <ul class="text-sm space-y-3">
+                        <li>• Container-Only Access</li>
+                        <li>• Build via External Tools</li>
+                        <li>• Secure Execution Environment</li>
+                        <li>• 100GB Data Storage</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="slide-3" class="slide items-center justify-center p-10 bg-white">
+        <div class="max-w-5xl w-full">
+            <h2 class="text-4xl font-bold mb-12 text-center text-gray-800">Add-ons & Professional Services</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+                <div class="flex gap-6">
+                    <div class="bg-blue-100 p-4 rounded-xl h-fit">🚀</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-800">Agentic Platform & AI Credits</h4>
+                        <p class="text-gray-600">Unlock **Vibe Coding** and autonomous AI agents. Credits billed based on LLM usage and token consumption.</p>
+                        <p class="mt-2 font-bold text-blue-600">Custom Consumption Rates</p>
+                    </div>
+                </div>
+                <div class="flex gap-6">
+                    <div class="bg-green-100 p-4 rounded-xl h-fit">🛠️</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-gray-800">Platform Implementation</h4>
+                        <p class="text-gray-600">Complete architectural setup, SSO integration, and environment hardening by DronaHQ experts.</p>
+                        <p class="mt-2 font-bold text-green-600">$3,000 USD (One-time)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 flex justify-between items-center">
+                <div>
+                    <h4 class="text-lg font-bold">Ready to scale?</h4>
+                    <p class="text-gray-500">Contact your account manager for volume discounts.</p>
+                </div>
+                <img src="https://www.dronahq.com/wp-content/uploads/2024/11/DronaHQ-Logo_Dark-1.png" class="h-8 opacity-40">
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 3;
+
+        function showSlide(n) {
+            document.querySelectorAll('.slide').forEach(s => s.classList.remove('active-slide'));
+            document.getElementById(`slide-${n}`).classList.add('active-slide');
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+    </script>
+</body>
+</html>
